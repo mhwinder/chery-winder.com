@@ -3,4 +3,5 @@ Disallow: /
 
 User-agent: *
 Disallow: /archive/
-Disallow: /canvas/
+Disallow: /javascript/
+Disallow: /images/

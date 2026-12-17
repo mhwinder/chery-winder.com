@@ -1,0 +1,77 @@
+/* Full black background */
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+  position: relative;
+}
+
+/* Canvas fills the screen */
+canvas {
+  display: block;
+}
+
+/* Horizon fog overlay with magenta glow starting ~40% from bottom */
+body::after {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(to top,
+    black 48%,                      /* bottom 40% stays black */
+    rgba(255, 0, 255, 0.8) 55%,     /* magenta starts */
+    rgba(255, 0, 255, 0.5) 65%,     /* fades out */
+    transparent 90%,               /* clear area */
+    black 90%                      /* fades to black again at top */
+  );
+
+  mix-blend-mode: screen;
+  z-index: 1;
+}
+
+#gameWrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2; /* ABOVE ::after background */
+  pointer-events: none; /* So clicks go to canvas */
+}
+
+#scoreDisplay {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-family: 'Courier New', monospace;
+  font-size: 24px;
+  color: #00ff00;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 6px 12px;
+  border: 2px solid #00ff00;
+  border-radius: 4px;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+#gameOverlay {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Courier New', monospace;
+  font-size: 32px;
+  color: #00ff00;
+  background-color: rgba(0, 0, 0, 0.8);
+  border: 2px solid #00ff00;
+  padding: 20px 40px;
+  border-radius: 8px;
+  text-align: center;
+  z-index: 20;
+  pointer-events: none;
+  display: none; /* Shown via JS */
+}

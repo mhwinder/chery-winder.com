@@ -1,43 +1,35 @@
-<html>
-  <style>
-    canvas{
-      position:absolute;
-      left:0;
-      top:0;
-      z-index:-1;
-    }
-    .resDiv {
-        border: 5px outset rgba(255, 255, 255, .5);;
-        background-color: rgba(255, 255, 255, .5);;
-        text-align: left;
-        width: fit-content;
-        margin: 10px;
-      }
-      h1{
-        color: white;
-      }
-  </style>
+<!DOCTYPE html>
+<html lang="en">
 
-  <script type="text/javascript" src="canvas/index_bg.js"></script>
+  <script type="text/javascript" src="javascript/animated_bg.js"></script>
 
   <head>
+      <link rel="stylesheet" href="site_style.css">
       <title>Old Webpages</title>
   </head>
 
-  <body>
-    <canvas id="myCanvas" style="border:1px solid #c3c3c3;">
-      Your browser does not support the canvas element.
-    </canvas>
+  <body style="background: linear-gradient(to top right, #FF4444 0%, #7733ff 100%);" onload="init()">
 
-    <h1>Old Webpages</h1>
-    <div class="resDiv"><a href="archive/about_2021.html">Bio Page 2021</a></div>
-    <div class="resDiv"><a href="archive/undergrad/undergrad_index.html">Undergrad Website</a></div>
-    <div class="resDiv"><a href="archive/undergrad/wildlife/wildlife_main.html">UNH Wildlife Society 2008</a></div>
-    <div class="resDiv"><a href="archive/lab_timer.html">Lab Final Exam timer</a></div>
-    <h1>External Links</h1>
-    <div class="resDiv"><a href="https://mikeandstephchery-winder.wedsites.com/">mikeandstephchery-winder.wedsites.com/</a> - My wedding website</div>
-    <div class="resDiv"><a href="https://artamyjean.com/">ArtAmyJean.com</a> - My sisters website</div>
-    <div class="resDiv"><a href="http://rdfrm.dyndns.org/">rdfrm.com</a> - My dads website</div>
+    <div class="body_div" >
+
+      <div class="link_div" >
+
+        <h1>Old Webpages</h1>
+        <a href="archive/about_2021.html">Bio Page 2021</a><br>
+        <a href="archive/about_2023.html">Bio Page 2023</a><br>
+        <a href="archive/about_2026.html">Bio Page 2026</a><br>
+        <a href="archive/wedding_site_clean/index_WedSites.htm">mikeandstephchery-winder.wedsites.com/</a> - My wedding website, a local copy<br>
+        <a href="archive/mhwinder_2023_index.html">mhwinder.com</a><br>
+        <a href="archive/undergrad/undergrad_index.html">Undergrad Website</a><br>
+        <a href="archive/undergrad/wildlife/wildlife_main.html">UNH Wildlife Society 2008</a><br>
+        <a href="archive/lab_timer.html">Lab Final Exam timer</a><br>
+        <h1>External Links</h1>
+        <a href="https://artamyjean.com/">ArtAmyJean.com</a> - My sisters website<br>
+        <a href="http://rdfrm.dyndns.org/">rdfrm.com</a> - My dads website<br>
+      </div>
+    </div>
+
+
 
   </body>
 </html>

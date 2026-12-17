@@ -1,64 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 
-  <script type="text/javascript" src="canvas/index_bg.js"></script>
+  <script type="text/javascript" src="javascript/animated_bg.js"></script>
 
   <head>
-      <link rel="stylesheet" href="canvas_bg.css">
-      <title>Mike Chery-Winder</title>
+      <link rel="stylesheet" href="site_style.css">
+      <title>Chery-Winder</title>
   </head>
 
-  <body>
-    <canvas id="myCanvas" class="canv_bg" style="border:1px solid #c3c3c3;">
-      Your browser does not support the canvas element.
-    </canvas>
+  <body onload="init()">
 
-    <h1 style="color:white;">Hi, I'm Mike Chery-Winder - Not Sorry! This is forever under construction!</h1>
+    <div class="body_div">
 
-    <a class="tile" href="about.html">
-      <img src="images/winder_pic.jpg" alt="photo of me" height="160" width="150">
-      About Me
-    </a>
+      <h1 class="my_text">Welcome to the Chery-Winder family website!</h1>
 
-    <a class="tile" href="chery-winder_resume.pdf">
-      <img src="images/resume_icon.png" alt="resume icon" class="thumb">
-      Resume
-    </a>
+      <img style="height:80%;width:80%;" src="images/photos/family21.jpeg" alt="Chery-Winder Family">
 
-    <a class="tile" href="https://www.linkedin.com/in/mhwinder/">
-      <img src="images/linkedin-circle.png" alt="linkedin logo" class="thumb">
-      Linkedin
-    </a>
+      <p class="my_text"> Click on a picture below to go to the page for the respective family member! </p>
 
-    <a class="tile" href="https://mhwinder.medium.com/">
-      <img src="images/medium_logo.png" alt="medium logo" class="thumb">
-      Medium Blog
-    </a>
+      <a class="grid_div" href="mike.html">
+        <img src="images/photos/mike_web.jpg" alt="Picture of Mike">
+        <h2>Mike</h2>
+      </a>
 
-    <a class="tile" href="https://github.com/mhwinder">
-      <img src="images/github.png" alt="github logo" class="thumb">
-      GitHub
-    </a>
+      <a class="grid_div" href="steph.html">
+        <img src="images/photos/steppy_falls.jpg" alt="Picture of Steph">
+        <h2>Steph</h2>
+      </a>
 
-    <a class="tile" href="https://www.youtube.com/user/GugloPWN">
-      <img src="images/youtube_logo.png" alt="youtube logo" class="thumb">
-      YouTube
-    </a>
+      <a class="grid_div" href="tobin.html">
+        <img style="object-position: top;" src="images/photos/tobin21.jpg" alt="Picture of Tobin">
+        <h2>Tobin</h2>
+      </a>
 
-    <a class="tile" href="canvas_index_aqua.html">
-      <img src="images/html5-canvas-logo-alpha.png" alt="canvas preview" class="thumb">
-      Fun with HTML Canvas
-    </a>
+      <a class="grid_div" href="cassie.html">
+        <img src="images/photos/cassie_web.jpg" alt="Picture of Cassie">
+        <h2>Cassie</h2>
+      </a>
 
-    <a class="tile" href="godot_index.html">
-      <img src="images/godot_icon.svg" alt="godot preview" class="thumb">
-      Godot
-    </a>
+    </div>
 
-    <a class="tile" href="archive_index.html">
-      <img src="images/file_archive_icon.png" alt="site preview" class="thumb">
-      Old Webpages
-    </a>
+
 
   </body>
 </html>
