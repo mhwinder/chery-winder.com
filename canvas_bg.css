@@ -1,8 +1,11 @@
 .canv_bg {
   position:absolute;
-  left:0;
-  top:0;
+  left:0px;
+  top:0px;
   z-index:-1;
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 .thumb {
   height:160px;
@@ -17,7 +20,15 @@
     width: 176px;
     margin: 10px;
 }
-/*body {
-  overflow: hidden; // Hide scrollbars
+body {
+  height: 100%;
+  display: block;
+  margin:0px;
+  padding:0px;
 }
-*/
+
+canvas {
+  width: 100%;
+  height: 100%;
+  display: block;   /* this is IMPORTANT! */
+}

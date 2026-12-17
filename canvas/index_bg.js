@@ -29,7 +29,7 @@ function draw() {
   var ctx = c.getContext("2d");
 
   //resize_canvas()
-  //c.top = window.scrollY;
+  c.top = window.scrollY;
   c.width = x_canv;
 	c.height = y_canv;
 
