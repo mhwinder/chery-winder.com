@@ -1,1 +1,14 @@
 ErrorDocument 404 /fourofour.html
+
+# Keep old mhwinder.com links working. 301 = moved permanently,
+# so browsers and search engines update to the new address.
+Redirect 301 /about.html /mike.html
+Redirect 301 /canvas_index_aqua.html /javascript_index.html
+Redirect 301 /godot_index.html /mike.html
+Redirect 301 /chery-winder_resume.pdf /Michael%20Chery-Winder%20-%20Resume.pdf
+Redirect 301 /canvas_bg.css /javascript/canvas/canvas_bg.css
+RedirectMatch 301 ^/canvas/(.*)$ /javascript/canvas/$1
+
+# Don't serve repo housekeeping files if they end up on the server.
+RedirectMatch 404 (^|/)\.git
+RedirectMatch 404 ^/README\.md$
