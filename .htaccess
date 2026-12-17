@@ -1,4 +1,4 @@
-ErrorDocument 404 /fourofour.html
+ErrorDocument 404 /404.html
 
 # Keep old mhwinder.com links working. 301 = moved permanently,
 # so browsers and search engines update to the new address.

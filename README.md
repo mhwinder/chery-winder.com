@@ -20,7 +20,7 @@ before the switch are still in the git history.
 - `archive/` - Old websites and pages, kept as they were
 - `images/logos/`, `images/photos/` - Images
 - `site_style.css` - Shared styles
-- `fourofour.html` - Custom 404 page
+- `404.html` - Custom 404 page (used by both DreamHost and GitHub Pages)
 - `.htaccess` - Apache config: the 404 page, plus redirects that keep old
   mhwinder.com links working
 
